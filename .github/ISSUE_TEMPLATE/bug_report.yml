@@ -1,0 +1,25 @@
+name: 问题反馈 / Bug Report
+description: 报告页面异常、显示错乱、播放卡顿、数据/年表错漏等问题
+labels: ["bug"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 出问题的页面链接 / Page URL
+      placeholder: https://ark.luosky.net/...
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤 / What happened?
+      description: 请尽量说明你点了什么、看到了什么、原本预期是什么（可直接粘贴截图）。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备与浏览器 / Device & Browser
+      placeholder: 例如：iPhone Safari / Windows Chrome / 微信小程序
+    validations:
+      required: false

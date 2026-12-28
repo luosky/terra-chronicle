@@ -1,0 +1,17 @@
+name: 功能建议或数据补充 / Feature & Data Request
+description: 提出新功能想法、交互优化或补充剧情/年表/PV/人物资料
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 建议内容 / Your suggestion
+      description: 请描述你希望增加或改进的功能，以及使用场景。
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: 参考链接或补充说明（可选）/ References (optional)
+    validations:
+      required: false
